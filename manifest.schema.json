@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://robo-meister.com/schemas/accounting-jurisdiction-pack-manifest.v1.json",
+  "title": "Accounting Jurisdiction Pack Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "packageKey",
+    "name",
+    "countryCode",
+    "scopeLevel",
+    "module",
+    "supportedEntityTypes",
+    "capabilities",
+    "requiresPackages",
+    "maturity",
+    "rolloutStatus",
+    "internalOnly",
+    "todo",
+    "store"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "default": "1.0.0"
+    },
+    "packageKey": {
+      "type": "string",
+      "minLength": 3
+    },
+    "name": {
+      "type": "string",
+      "minLength": 3
+    },
+    "countryCode": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 3
+    },
+    "scopeLevel": {
+      "type": "string",
+      "enum": ["country", "federal", "state"]
+    },
+    "stateCode": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 3
+    },
+    "module": {
+      "type": "string",
+      "const": "accounting"
+    },
+    "supportedEntityTypes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "capabilities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "requiresPackages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "maturity": {
+      "type": "string",
+      "enum": ["planned", "alpha", "beta", "ga"]
+    },
+    "rolloutStatus": {
+      "type": "string",
+      "enum": ["internal_showcase", "pilot", "limited_public", "public"]
+    },
+    "internalOnly": {
+      "type": "boolean"
+    },
+    "todo": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "string"
+    },
+    "store": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "summary",
+        "jurisdictionScope",
+        "maturity",
+        "includedCapabilities",
+        "subscriptionRelation",
+        "roadmap"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 3
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 10
+        },
+        "jurisdictionScope": {
+          "type": "string",
+          "minLength": 2
+        },
+        "maturity": {
+          "type": "string",
+          "enum": ["planned", "alpha", "beta", "ga"]
+        },
+        "includedCapabilities": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "subscriptionRelation": {
+          "type": "string",
+          "minLength": 3
+        },
+        "roadmap": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "scopeLevel": {
+            "const": "state"
+          }
+        }
+      },
+      "then": {
+        "required": ["stateCode"]
+      }
+    }
+  ]
+}

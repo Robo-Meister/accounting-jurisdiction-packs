@@ -1,0 +1,48 @@
+{
+  "version": "1.0.0",
+  "packageKey": "acc.us.state.fl",
+  "name": "US Florida Accounting State Pack",
+  "countryCode": "US",
+  "scopeLevel": "state",
+  "stateCode": "FL",
+  "module": "accounting",
+  "supportedEntityTypes": [
+    "sole_proprietor",
+    "llc_single_member",
+    "llc_partnership",
+    "corporation"
+  ],
+  "capabilities": [
+    "state_registration_profile",
+    "state_nexus_profile_hooks",
+    "state_filing_task_pack"
+  ],
+  "requiresPackages": [
+    "acc.us.base",
+    "acc.us.federal.core"
+  ],
+  "maturity": "planned",
+  "rolloutStatus": "internal_showcase",
+  "internalOnly": true,
+  "todo": [
+    "define FL filing-profile mappings",
+    "add rollout quality gates"
+  ],
+  "notes": "Fourth-priority state.",
+  "store": {
+    "title": "US Florida Accounting State Pack",
+    "summary": "Florida state overlay starter for registration profile workflows and state filing task integration hooks.",
+    "jurisdictionScope": "US / state / FL",
+    "maturity": "planned",
+    "includedCapabilities": [
+      "state_registration_profile",
+      "state_nexus_profile_hooks",
+      "state_filing_task_pack"
+    ],
+    "subscriptionRelation": "Planned Florida add-on for accounting-us federal path subscribers.",
+    "roadmap": [
+      "publish florida filing profile starter",
+      "add state task reminder automation presets"
+    ]
+  }
+}

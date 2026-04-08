@@ -1,0 +1,48 @@
+{
+  "version": "1.0.0",
+  "packageKey": "acc.us.state.tx",
+  "name": "US Texas Accounting State Pack",
+  "countryCode": "US",
+  "scopeLevel": "state",
+  "stateCode": "TX",
+  "module": "accounting",
+  "supportedEntityTypes": [
+    "sole_proprietor",
+    "llc_single_member",
+    "llc_partnership",
+    "corporation"
+  ],
+  "capabilities": [
+    "state_registration_profile",
+    "state_nexus_profile_hooks",
+    "state_filing_task_pack"
+  ],
+  "requiresPackages": [
+    "acc.us.base",
+    "acc.us.federal.core"
+  ],
+  "maturity": "planned",
+  "rolloutStatus": "internal_showcase",
+  "internalOnly": true,
+  "todo": [
+    "define TX filing-profile mappings",
+    "add state review checklist"
+  ],
+  "notes": "Third-priority state.",
+  "store": {
+    "title": "US Texas Accounting State Pack",
+    "summary": "Texas state overlay starter for nexus profile handling and state filing task pack integration.",
+    "jurisdictionScope": "US / state / TX",
+    "maturity": "planned",
+    "includedCapabilities": [
+      "state_registration_profile",
+      "state_nexus_profile_hooks",
+      "state_filing_task_pack"
+    ],
+    "subscriptionRelation": "Planned Texas add-on for accounting-us federal path subscribers.",
+    "roadmap": [
+      "publish texas filing profile starter",
+      "add reconciliation exception routing presets"
+    ]
+  }
+}

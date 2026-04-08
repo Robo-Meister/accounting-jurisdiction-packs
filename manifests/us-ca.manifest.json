@@ -1,0 +1,48 @@
+{
+  "version": "1.0.0",
+  "packageKey": "acc.us.state.ca",
+  "name": "US California Accounting State Pack",
+  "countryCode": "US",
+  "scopeLevel": "state",
+  "stateCode": "CA",
+  "module": "accounting",
+  "supportedEntityTypes": [
+    "llc_single_member",
+    "llc_partnership",
+    "corporation"
+  ],
+  "capabilities": [
+    "state_registration_profile",
+    "state_statement_of_information_support",
+    "state_nexus_profile_hooks",
+    "sales_tax_pack_extension"
+  ],
+  "requiresPackages": [
+    "acc.us.base",
+    "acc.us.federal.core"
+  ],
+  "maturity": "planned",
+  "rolloutStatus": "internal_showcase",
+  "internalOnly": true,
+  "todo": [
+    "add CA-specific filing profile operator",
+    "publish state validation checklist"
+  ],
+  "notes": "Second-priority state after Wyoming.",
+  "store": {
+    "title": "US California Accounting State Pack",
+    "summary": "California-focused state overlay for registration profile handling, statement-of-information support, and tax hooks.",
+    "jurisdictionScope": "US / state / CA",
+    "maturity": "planned",
+    "includedCapabilities": [
+      "state_registration_profile",
+      "state_statement_of_information_support",
+      "sales_tax_pack_extension"
+    ],
+    "subscriptionRelation": "Planned California add-on for accounting-us federal path subscribers.",
+    "roadmap": [
+      "ship California filing profile templates",
+      "add state compliance task generator mappings"
+    ]
+  }
+}

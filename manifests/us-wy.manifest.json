@@ -1,0 +1,47 @@
+{
+  "version": "1.0.0",
+  "packageKey": "acc.us.state.wy",
+  "name": "US Wyoming Accounting State Pack",
+  "countryCode": "US",
+  "scopeLevel": "state",
+  "stateCode": "WY",
+  "module": "accounting",
+  "supportedEntityTypes": [
+    "llc_single_member",
+    "llc_partnership",
+    "corporation"
+  ],
+  "capabilities": [
+    "state_registration_profile",
+    "state_annual_report_support",
+    "state_nexus_profile_hooks"
+  ],
+  "requiresPackages": [
+    "acc.us.base",
+    "acc.us.federal.core"
+  ],
+  "maturity": "alpha",
+  "rolloutStatus": "internal_showcase",
+  "internalOnly": true,
+  "todo": [
+    "validate state filing evidence model",
+    "connect state task deadlines to operator workflow"
+  ],
+  "notes": "First-priority launch state.",
+  "store": {
+    "title": "US Wyoming Accounting State Pack",
+    "summary": "Wyoming state overlay for annual report readiness, registration profile support, and state nexus hooks.",
+    "jurisdictionScope": "US / state / WY",
+    "maturity": "alpha",
+    "includedCapabilities": [
+      "state_registration_profile",
+      "state_annual_report_support",
+      "state_nexus_profile_hooks"
+    ],
+    "subscriptionRelation": "Requires accounting-us federal path subscription and Wyoming state add-on.",
+    "roadmap": [
+      "wire annual-report evidence package checks",
+      "add operator exception SLA dashboards"
+    ]
+  }
+}

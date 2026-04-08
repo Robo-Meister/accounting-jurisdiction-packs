@@ -1,0 +1,47 @@
+{
+  "version": "1.0.0",
+  "packageKey": "acc.us.base",
+  "name": "US Accounting Base",
+  "countryCode": "US",
+  "scopeLevel": "country",
+  "module": "accounting",
+  "supportedEntityTypes": [
+    "sole_proprietor",
+    "llc_single_member",
+    "llc_partnership",
+    "corporation"
+  ],
+  "capabilities": [
+    "general_ledger",
+    "journal_entries",
+    "invoice_bill_payment_workflows",
+    "period_close",
+    "gaap_oriented_reporting_foundation"
+  ],
+  "requiresPackages": [],
+  "maturity": "beta",
+  "rolloutStatus": "internal_showcase",
+  "internalOnly": true,
+  "todo": [
+    "add stronger dual-basis cash/accrual report toggles",
+    "expand owner-draw and equity workflow templates"
+  ],
+  "notes": "Internal-first US launch foundation package.",
+  "store": {
+    "title": "US Accounting Base",
+    "summary": "Core U.S. bookkeeping foundation with GL, journals, close workflows, and bank reconciliation entrypoints.",
+    "jurisdictionScope": "US / country",
+    "maturity": "beta",
+    "includedCapabilities": [
+      "general_ledger",
+      "journal_entries",
+      "period_close",
+      "bank_reconciliation_entrypoint"
+    ],
+    "subscriptionRelation": "Included in accounting-us foundation subscription tier.",
+    "roadmap": [
+      "publish federal bundle dependency templates",
+      "add configurable close-control presets"
+    ]
+  }
+}

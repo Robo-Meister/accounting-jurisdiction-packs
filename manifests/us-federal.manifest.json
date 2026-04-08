@@ -1,0 +1,48 @@
+{
+  "version": "1.0.0",
+  "packageKey": "acc.us.federal.core",
+  "name": "US Federal Accounting Support",
+  "countryCode": "US",
+  "scopeLevel": "federal",
+  "module": "accounting",
+  "supportedEntityTypes": [
+    "sole_proprietor",
+    "llc_single_member",
+    "llc_partnership",
+    "corporation"
+  ],
+  "capabilities": [
+    "federal_recordkeeping_handoff",
+    "irs_1099_support_surface",
+    "federal_year_end_export_handoff"
+  ],
+  "requiresPackages": [
+    "acc.us.base"
+  ],
+  "maturity": "beta",
+  "rolloutStatus": "pilot",
+  "internalOnly": false,
+  "todo": [
+    "expand payroll adapter coverage for additional providers",
+    "publish federal reviewer task templates"
+  ],
+  "notes": "Federal layer sits above US base.",
+  "store": {
+    "title": "US Federal Accounting Support",
+    "summary": "Federal overlay for reporting handoff and 1099-oriented support surfaces on top of U.S. base.",
+    "jurisdictionScope": "US / federal",
+    "maturity": "beta",
+    "includedCapabilities": [
+      "federal_recordkeeping_handoff",
+      "irs_1099_support_surface",
+      "federal_year_end_export_handoff"
+    ],
+    "subscriptionRelation": "Requires active accounting-us foundation subscription with federal add-on.",
+    "roadmap": [
+      "deliver payment-driven 1099 aggregation",
+      "add federal reviewer task templates",
+      "expand payroll adapter coverage for additional providers",
+      "publish federal rollout gate evidence snapshots"
+    ]
+  }
+}
